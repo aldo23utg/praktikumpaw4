@@ -1,0 +1,16 @@
+INSERT INTO `paw1462300184controllers` (`nama`, `nbi`, `praktikum`, `sesi`, `created_at`, `updated_at`) VALUES
+('Ahmad Fauzi', 1462300101, 'Pengembangan Aplikasi Web', 1, NOW(), NOW()),
+('Budi Santoso', 1462300102, 'Pemrograman Objek', 2, NOW(), NOW()),
+('Citra Dewi', 1462300103, 'Basis Data Lanjut', 1, NOW(), NOW()),
+('Dian Pratama', 1462300104, 'Jaringan Komputer', 3, NOW(), NOW()),
+('Eko Prasetyo', 1462300105, 'Pengembangan Aplikasi Web', 2, NOW(), NOW()),
+('Fani Rahmawati', 1462300106, 'Pemrograman Objek', 1, NOW(), NOW()),
+('Gilang Saputra', 1462300107, 'Basis Data Lanjut', 3, NOW(), NOW()),
+('Hana Pertiwi', 1462300108, 'Jaringan Komputer', 2, NOW(), NOW()),
+('Indra Gunawan', 1462300109, 'Pengembangan Aplikasi Web', 4, NOW(), NOW()),
+('Joko Susilo', 1462300110, 'Pemrograman Objek', 3, NOW(), NOW()),
+('Kartika Sari', 1462300111, 'Basis Data Lanjut', 2, NOW(), NOW()),
+('Lukman Hakim', 1462300112, 'Jaringan Komputer', 4, NOW(), NOW()),
+('Maya Lestari', 1462300113, 'Pengembangan Aplikasi Web', 3, NOW(), NOW()),
+('Nina Herlina', 1462300114, 'Pemrograman Objek', 4, NOW(), NOW()),
+('Oscar Wijaya', 1462300115, 'Basis Data Lanjut', 4, NOW(), NOW());

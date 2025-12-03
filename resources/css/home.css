@@ -1,0 +1,140 @@
+/* Pengaturan Dasar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    /* Tambahan agar footer tetap di bawah layout */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigasi */
+nav {
+    background-color: #f4f4f4;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Membuat item menu sejajar */
+}
+
+nav li {
+    margin-right: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Konten Utama */
+main {
+    width: 100%;
+    /* Tambahan agar main mengisi ruang kosong dan mendorong footer ke bawah */
+    flex: 1;
+}
+
+/* Bagian Hero (Atas) */
+.hero-section {
+    text-align: center;
+    padding: 180px 20px; /* Padding besar untuk mendorong konten ke tengah */
+    box-sizing: border-box;
+}
+
+.hero-section h1 {
+    margin: 0 0 10px 0;
+    font-size: 32px;
+}
+
+.hero-section p {
+    margin: 0;
+    font-size: 18px;
+    color: #555;
+}
+
+/* Bagian Konten (Bawah) */
+.content-section {
+    background-color: #e9e9e9; /* Warna abu-abu */
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-section .card {
+    display: flex;
+    align-items: center;
+    max-width: 600px;
+}
+
+.content-section .image-placeholder {
+    width: 150px;
+    height: 200px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    flex-shrink: 0; /* Mencegah gambar menyusut */
+    box-sizing: border-box;
+    overflow: hidden; /* Memastikan gambar tidak keluar dari kotak */
+}
+
+/* Penyesuaian untuk gambar di dalam placeholder */
+.content-section .image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Membuat gambar menutupi area tanpa distorsi */
+}
+
+
+.content-section .text-content {
+    margin-left: 25px;
+}
+
+.content-section .text-content h2 {
+    margin: 0 0 10px 0;
+}
+
+.content-section .text-content p {
+    margin: 0;
+    color: #555;
+}
+
+/* --- BAGIAN BARU: FOOTER --- */
+footer {
+    background-color: #f4f4f4;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    margin-top: auto; /* Memastikan footer ada di paling bawah */
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 10px;
+}
+
+.social-item img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.social-item img:hover {
+    transform: scale(1.2);
+}
+
+.copyright {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}

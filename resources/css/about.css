@@ -1,0 +1,119 @@
+/* Pengaturan Dasar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    /* Tambahan agar footer tetap di bawah jika konten sedikit */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigasi */
+nav {
+    background-color: #f4f4f4;
+    padding: 15px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin-right: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Konten Utama */
+main {
+    width: 100%;
+    padding: 100px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    /* Tambahan agar main mengisi ruang kosong sebelum footer */
+    flex: 1;
+}
+
+.profile-container {
+    text-align: center;
+    max-width: 500px;
+}
+
+.profile-picture {
+    width: 160px;
+    height: 160px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    margin: 0 auto 25px auto;
+    overflow: hidden;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-container h1 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    color: #333;
+}
+
+.profile-container .nim {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    color: #666;
+}
+
+.profile-container .description {
+    margin: 0;
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* --- BAGIAN BARU: FOOTER --- */
+footer {
+    background-color: #f4f4f4;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+.social-container {
+    display: flex;
+    justify-content: center; /* Mengatur ikon agar berada di tengah halaman */
+    align-items: center;
+    gap: 25px; /* Jarak antar ikon */
+    margin-bottom: 10px;
+}
+
+/* Pengaturan Slot Gambar Icon */
+.social-item img {
+    width: 30px; /* Ukuran lebar icon */
+    height: 30px; /* Ukuran tinggi icon */
+    object-fit: contain;
+    transition: transform 0.2s ease; /* Efek animasi halus saat disentuh */
+}
+
+.social-item img:hover {
+    transform: scale(1.2); /* Membesar sedikit saat kursor diarahkan */
+}
+
+.copyright {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
